@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luis Henrique Batista | Portfólio de Dados</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --secondary: #a855f7;
+            --bg: #0b0f1a;
+            --card-bg: #161b2b;
+            --text-main: #e2e8f0;
+            --text-dim: #94a3b8;
+            --border: #2d3748;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        
+        body { background-color: var(--bg); color: var(--text-main); line-height: 1.6; }
+        
+        .container { max-width: 900px; margin: 0 auto; padding: 60px 20px; }
+
+        /* Estilo Aesthetic para a Foto */
+        header { text-align: center; margin-bottom: 50px; }
+        .profile-img {
+            width: 240px; height: 240px; border-radius: 50%;
+            object-fit: cover; object-position: center 20%;
+            border: 2px solid var(--primary);
+            box-shadow: 0 0 50px rgba(99, 102, 241, 0.2);
+            margin-bottom: 30px;
+            transition: transform 0.4s ease;
+        }
+        .profile-img:hover { transform: scale(1.05); }
+
+        h1 { font-size: 2.5rem; font-weight: 700; margin-bottom: 10px; letter-spacing: -1px; }
+        .subtitle { color: var(--primary); font-weight: 600; text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem; margin-bottom: 20px; }
+        .welcome-text { font-size: 1.1rem; color: var(--text-dim); max-width: 600px; margin: 0 auto 40px; }
+
+        /* Barra de Progresso Aesthetic */
+        .wip-box { background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 30px; margin-bottom: 60px; text-align: center; }
+        .progress-label { display: flex; justify-content: space-between; margin-bottom: 12px; font-size: 0.85rem; color: var(--text-dim); }
+        .progress-wrapper { background: var(--border); border-radius: 20px; height: 24px; overflow: hidden; position: relative; }
+        .progress-bar {
+            width: 40%; height: 100%;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            display: flex; align-items: center; justify-content: center;
+            font-weight: 700; font-size: 0.75rem; color: white;
+            animation: loading 2.5s ease-out forwards;
+        }
+
+        /* Seção Sobre Mim */
+        .section-divider { border: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--border), transparent); margin: 60px 0; }
+        .section-title { font-size: 1.8rem; margin-bottom: 25px; display: inline-block; border-bottom: 2px solid var(--primary); padding-bottom: 5px; }
+        .about-content { color: var(--text-dim); font-size: 1.05rem; text-align: justify; }
+
+        /* Grid de Habilidades (Inspirado na sua imagem) */
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 40px; margin-top: 30px; }
+        .skill-item { display: flex; align-items: flex-start; gap: 20px; }
+        .skill-icon-diamond {
+            min-width: 60px; height: 60px;
+            background: var(--card-bg); border: 1px solid var(--border);
+            transform: rotate(45deg); display: flex; align-items: center; justify-content: center;
+            transition: 0.3s;
+        }
+        .skill-icon-diamond i { transform: rotate(-45deg); color: var(--primary); font-size: 1.5rem; }
+        .skill-item:hover .skill-icon-diamond { border-color: var(--primary); box-shadow: 0 0 15px rgba(99, 102, 241, 0.3); }
+        
+        .skill-info h3 { font-size: 1.1rem; margin-bottom: 10px; color: var(--text-main); }
+        .skill-info ul { list-style: none; }
+        .skill-info li { font-size: 0.9rem; color: var(--text-dim); margin-bottom: 5px; display: flex; align-items: center; }
+        .skill-info li::before { content: "▹"; color: var(--primary); margin-right: 8px; }
+
+        /* Footer */
+        footer { text-align: center; padding: 60px 0 40px; border-top: 1px solid var(--border); }
+        .social-links a { color: var(--text-dim); font-size: 1.8rem; margin: 0 15px; transition: 0.3s; text-decoration: none; }
+        .social-links a:hover { color: var(--primary); transform: translateY(-5px); }
+        .email-display { display: block; margin-top: 20px; color: var(--primary); font-weight: 500; font-size: 0.95rem; }
+
+        @keyframes loading { from { width: 0%; } to { width: 40%; } }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <img src="images/foto-perfil.jpg" alt="Luis Henrique Batista" class="profile-img">
+            <h1>Luis Henrique Batista</h1>
+            <p class="subtitle">Data Analytics & Intelligence</p>
+            <p class="welcome-text">
+                Olá, seja muito bem-vindo(a) ao meu portfólio de projetos em Dados e Inteligência.
+            </p>
+        </header>
+
+        <main>
+            <div class="wip-box">
+                <div class="progress-label">
+                    <span><i class="fas fa-tools"></i> Em construção...</span>
+                    <span>Status: 40%</span>
+                </div>
+                <div class="progress-wrapper">
+                    <div class="progress-bar">40%</div>
+                </div>
+            </div>
+
+            <hr class="section-divider">
+
+            <section id="sobre">
+                <h2 class="section-title">Sobre Mim</h2>
+                <div class="about-content">
+                    <p>Meu nome é <strong>Luis Henrique</strong>. Sou engenheiro mecânico automobilístico por formação e cientista de dados. Trabalho como Analista de Dados e Inteligência na <strong>Juntos Somos Mais</strong> (joint venture entre Votorantim, Gerdau e Tigre).</p>
+                    <br>
+                    <p>Atualmente, enquanto monto esta página (Jan/26), estou atuando em projetos de classificação de produtos do sell-out de lojas de materiais de construção para treino de modelo do GPT via Databricks.</p>
+                </div>
+            </section>
+
+            <hr class="section-divider">
+
+            <section id="habilidades">
+                <h2 class="section-title">Habilidades</h2>
+                <div class="skills-grid">
+                    
+                    <div class="skill-item">
+                        <div class="skill-icon-diamond"><i class="fas fa-database"></i></div>
+                        <div class="skill-info">
+                            <h3>Engenharia Analítica</h3>
+                            <ul>
+                                <li>Databricks</li>
+                                <li>PySpark</li>
+                                <li>SQL (Hive / SQL)</li>
+                                <li>Python</li>
+                                <li>GitHub</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-icon-diamond"><i class="fas fa-rocket"></i></div>
+                        <div class="skill-info">
+                            <h3>Produto, Negócio & Liderança</h3>
+                            <ul>
+                                <li>Analytics para Produto</li>
+                                <li>Geração de Insights</li>
+                                <li>Storytelling com Dados</li>
+                                <li>Comunicação Executiva</li>
+                                <li>Liderança Técnica & Stakeholders</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com/barantesLuis" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/luis-henrique-batista-arantes-1b325b89/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <span class="email-display">barantes.luis@gmail.com</span>
+        <p style="margin-top: 20px; font-size: 0.8rem; color: var(--text-dim);">© 2026 Luis Henrique Batista</p>
+    </footer>
+
+</body>
+</html>
